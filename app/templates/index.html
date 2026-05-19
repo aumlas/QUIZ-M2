@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trends in Application Development Project</title>
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+</head>
+<body>
+  <div class="w3-container w3-padding-32">
+    <header class="w3-card w3-white w3-padding">
+      <h1>Trends in Application Development Project</h1>
+      <p>Lesson 2: Connect to PostgreSQL and display data</p>
+    </header>
+
+    <div class="w3-card w3-white w3-padding w3-margin-top">
+      <h2>Project Members</h2>
+      <table class="w3-table-all w3-hoverable">
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Description</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for x in obj %}
+            <tr>
+              <td>{{ x.name }}</td>
+              <td>{{ x.description }}</td>
+            </tr>
+          {% empty %}
+            <tr>
+              <td colspan="2">No members found.</td>
+            </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+
+    <footer class="w3-container w3-dark-grey w3-padding-16 w3-margin-top">
+      <p>Connect to PostgreSQL, create the Member model, and display data in a web page.</p>
+    </footer>
+  </div>
+</body>
+</html>
